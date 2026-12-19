@@ -1,12 +1,23 @@
 #include <stdio.h>
+int main()
+{
+    int t,n,i,first,last;
 
-int main() {
-    int T, A, B;
-    scanf("%d", &T);
+    scanf("%d",&t);
 
-    for(int i = 0; i < T; i++) {
-        scanf("%d %d", &A, &B);
-        printf("%d\n", A + B);
+    for(i=1;i<=t;i++)
+    {
+        scanf("%d",&n);
+
+        last=n%10;
+
+        for(;n>=10;n=n/10)
+        {
+        }
+
+        first=n;
+
+        printf("%d\n",first+last);
     }
 
     return 0;

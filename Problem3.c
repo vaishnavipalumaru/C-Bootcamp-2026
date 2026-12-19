@@ -1,22 +1,22 @@
 #include <stdio.h>
+int main()
+{
+    int t,n,i,digit,rev;
 
-int main() {
-    int T;
-    char ch;
+    scanf("%d",&t);
 
-    scanf("%d", &T);
+    for(i=1;i<=t;i++)
+    {
+        scanf("%d",&n);
+        rev=0;
 
-    for(int i = 0; i < T; i++) {
-        scanf(" %c", &ch);
+        for(;n>0;n=n/10)
+        {
+            digit=n%10;
+            rev=rev*10+digit;
+        }
 
-        if(ch == 'B' || ch == 'b')
-            printf("BattleShip\n");
-        else if(ch == 'C' || ch == 'c')
-            printf("Cruiser\n");
-        else if(ch == 'D' || ch == 'd')
-            printf("Destroyer\n");
-        else if(ch == 'F' || ch == 'f')
-            printf("Frigate\n");
+        printf("%d\n",rev);
     }
 
     return 0;

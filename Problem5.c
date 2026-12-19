@@ -1,18 +1,22 @@
 #include <stdio.h>
 
-int main() {
-    int T, A, B, C;
+int main()
+{
+    int T, N, K, i;
 
     scanf("%d", &T);
 
-    for(int i = 0; i < T; i++) {
-        scanf("%d %d %d", &A, &B, &C);
+    for(i = 0; i < T; i++)
+    {
+        scanf("%d %d", &N, &K);
 
-        if(A + B + C == 180) {
-            printf("YES\n");
+        if(K == 0)
+        {
+            printf("0 %d\n", N);
         }
-        else {
-            printf("NO\n");
+        else
+        {
+            printf("%d %d\n", N / K, N % K);
         }
     }
 
